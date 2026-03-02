@@ -1,0 +1,711 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Percetakan Satuan — Undangan, Brosur, Spanduk, Kaos</title>
+  <meta name="description" content="Percetakan satuan & cepat: undangan, brosur, spanduk, kaos. Bisa desain, revisi cepat, kirim/ambil di tempat." />
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          boxShadow: { soft: "0 12px 32px rgba(0,0,0,.10)" }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+
+<body class="bg-slate-950 text-slate-100">
+  <!-- Top Bar -->
+  <div class="border-b border-white/10 bg-slate-950/80 backdrop-blur supports-[backdrop-filter]:bg-slate-950/60 sticky top-0 z-50">
+    <header class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 items-center justify-between">
+        <!-- Brand -->
+        <a href="#home" class="flex items-center gap-3">
+          <div class="h-9 w-9 rounded-xl bg-gradient-to-br from-indigo-500 to-cyan-400 shadow-soft"></div>
+          <div class="leading-tight">
+            <p class="font-semibold tracking-tight">CetakSatuan</p>
+            <p class="text-xs text-slate-300">Undangan • Brosur • Spanduk • Kaos</p>
+          </div>
+        </a>
+
+        <!-- Desktop Menu -->
+        <nav class="hidden md:flex items-center gap-6 text-sm text-slate-200">
+          <a class="hover:text-white transition" href="#about">About</a>
+          <a class="hover:text-white transition" href="#produk">Produk</a>
+          <a class="hover:text-white transition" href="#faq">FAQ</a>
+          <a class="hover:text-white transition" href="#contact">Contact</a>
+        </nav>
+
+        <!-- CTA -->
+        <div class="hidden md:flex items-center gap-3">
+          <a href="#contact" class="rounded-xl border border-white/15 px-4 py-2 text-sm hover:bg-white/5 transition">
+            Tanya Harga
+          </a>
+          <a href="https://wa.me/6280000000000?text=Halo%20CetakSatuan,%20saya%20mau%20tanya%20cetak%20..." target="_blank"
+             class="rounded-xl bg-white text-slate-900 px-4 py-2 text-sm font-semibold hover:opacity-90 transition">
+            Order via WhatsApp
+          </a>
+        </div>
+
+        <!-- Mobile Button -->
+        <button id="btnMobile" class="md:hidden inline-flex items-center justify-center rounded-xl border border-white/15 p-2 hover:bg-white/5 transition"
+                aria-label="Buka menu">
+          <!-- hamburger -->
+          <svg id="iconOpen" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <!-- close -->
+          <svg id="iconClose" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobileMenu" class="md:hidden hidden pb-4">
+        <div class="grid gap-2 text-sm">
+          <a class="rounded-xl border border-white/10 px-4 py-3 hover:bg-white/5 transition" href="#about">About</a>
+          <a class="rounded-xl border border-white/10 px-4 py-3 hover:bg-white/5 transition" href="#produk">Produk</a>
+          <a class="rounded-xl border border-white/10 px-4 py-3 hover:bg-white/5 transition" href="#faq">FAQ</a>
+          <a class="rounded-xl border border-white/10 px-4 py-3 hover:bg-white/5 transition" href="#contact">Contact</a>
+          <a class="rounded-xl bg-white text-slate-900 px-4 py-3 font-semibold hover:opacity-90 transition"
+             href="https://wa.me/6280000000000?text=Halo%20CetakSatuan,%20saya%20mau%20tanya%20cetak%20..." target="_blank">
+            Order via WhatsApp
+          </a>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <!-- HERO -->
+  <section id="home" class="relative overflow-hidden">
+    <!-- background blobs -->
+    <div class="pointer-events-none absolute inset-0 -z-10">
+      <div class="absolute -top-24 -left-24 h-80 w-80 rounded-full bg-indigo-500/25 blur-3xl"></div>
+      <div class="absolute top-40 -right-24 h-80 w-80 rounded-full bg-cyan-400/20 blur-3xl"></div>
+      <div class="absolute bottom-0 left-1/2 -translate-x-1/2 h-64 w-[40rem] bg-white/5 blur-3xl"></div>
+    </div>
+
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div>
+          <div class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs text-slate-200">
+            <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+            Cetak satuan & grosir • Bisa desain • Revisi cepat
+          </div>
+
+          <h1 class="mt-5 text-4xl sm:text-5xl font-semibold tracking-tight">
+            Percetakan Satuan
+            <span class="block bg-gradient-to-r from-indigo-400 to-cyan-300 bg-clip-text text-transparent">
+              Hasil Rapi, Proses Cepat, Harga Masuk Akal
+            </span>
+          </h1>
+
+          <p class="mt-4 text-slate-300 leading-relaxed">
+            Mau cetak <b>undangan</b>, <b>brosur</b>, <b>spanduk</b>, atau <b>kaos</b>?
+            Kirim file, pilih bahan, kami proses. Bisa satuan untuk kebutuhan mendadak.
+          </p>
+
+          <div class="mt-7 flex flex-col sm:flex-row gap-3">
+            <a href="#produk" class="rounded-2xl bg-white text-slate-900 px-6 py-3 font-semibold hover:opacity-90 transition text-center">
+              Lihat Produk
+            </a>
+            <a href="#contact" class="rounded-2xl border border-white/15 px-6 py-3 hover:bg-white/5 transition text-center">
+              Konsultasi Gratis
+            </a>
+          </div>
+
+          <div class="mt-8 grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+              <p class="text-xs text-slate-300">Estimasi</p>
+              <p class="mt-1 font-semibold">1–2 Hari*</p>
+            </div>
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+              <p class="text-xs text-slate-300">Revisi</p>
+              <p class="mt-1 font-semibold">Cepat</p>
+            </div>
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+              <p class="text-xs text-slate-300">Bahan</p>
+              <p class="mt-1 font-semibold">Banyak</p>
+            </div>
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+              <p class="text-xs text-slate-300">Order</p>
+              <p class="mt-1 font-semibold">WA / Datang</p>
+            </div>
+          </div>
+
+          <p class="mt-3 text-xs text-slate-400">*Tergantung jenis produk & antrean produksi.</p>
+        </div>
+
+        <!-- Hero Card -->
+        <div class="relative">
+          <div class="rounded-3xl border border-white/10 bg-gradient-to-b from-white/10 to-white/5 shadow-soft overflow-hidden">
+            <div class="p-6 sm:p-8">
+              <div class="flex items-center justify-between">
+                <p class="font-semibold">Simulasi Order Cepat</p>
+                <span class="text-xs rounded-full border border-white/10 bg-white/5 px-3 py-1 text-slate-200">Tanpa ribet</span>
+              </div>
+
+              <div class="mt-5 grid gap-4">
+                <div class="rounded-2xl border border-white/10 bg-slate-950/40 p-4">
+                  <p class="text-xs text-slate-300">1) Pilih produk</p>
+                  <p class="mt-1 font-medium">Undangan / Brosur / Spanduk / Kaos</p>
+                </div>
+                <div class="rounded-2xl border border-white/10 bg-slate-950/40 p-4">
+                  <p class="text-xs text-slate-300">2) Kirim file</p>
+                  <p class="mt-1 font-medium">PDF/AI/PSD/Canva (kami bantu cek)</p>
+                </div>
+                <div class="rounded-2xl border border-white/10 bg-slate-950/40 p-4">
+                  <p class="text-xs text-slate-300">3) Konfirmasi</p>
+                  <p class="mt-1 font-medium">Bahan, ukuran, jumlah, finishing</p>
+                </div>
+                <div class="rounded-2xl border border-white/10 bg-slate-950/40 p-4">
+                  <p class="text-xs text-slate-300">4) Produksi & ambil/kirim</p>
+                  <p class="mt-1 font-medium">Update progress via WhatsApp</p>
+                </div>
+              </div>
+
+              <div class="mt-6 flex flex-col sm:flex-row gap-3">
+                <a href="https://wa.me/6280000000000?text=Halo%20CetakSatuan,%20saya%20mau%20order%20..." target="_blank"
+                   class="rounded-2xl bg-emerald-400 text-slate-950 px-5 py-3 font-semibold hover:opacity-90 transition text-center">
+                  Chat WhatsApp Sekarang
+                </a>
+                <a href="#faq" class="rounded-2xl border border-white/15 px-5 py-3 hover:bg-white/5 transition text-center">
+                  Baca FAQ
+                </a>
+              </div>
+            </div>
+
+            <div class="border-t border-white/10 bg-slate-950/30 p-6 sm:p-8">
+              <div class="grid sm:grid-cols-3 gap-4 text-sm">
+                <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+                  <p class="text-slate-300 text-xs">Cek File</p>
+                  <p class="mt-1 font-semibold">Gratis</p>
+                </div>
+                <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+                  <p class="text-slate-300 text-xs">Proof/Preview</p>
+                  <p class="mt-1 font-semibold">Sebelum cetak</p>
+                </div>
+                <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+                  <p class="text-slate-300 text-xs">Finishing</p>
+                  <p class="mt-1 font-semibold">Laminasi, potong, dll</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="absolute -bottom-6 -right-6 hidden sm:block rounded-3xl border border-white/10 bg-white/5 px-5 py-4 text-sm text-slate-200 shadow-soft">
+            <p class="font-semibold">Butuh cepat?</p>
+            <p class="text-slate-300">Tanyakan opsi express.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-14 sm:py-20 border-t border-white/10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-10 items-start">
+        <div>
+          <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight">Tentang Kami</h2>
+          <p class="mt-4 text-slate-300 leading-relaxed">
+            <b>CetakSatuan</b> fokus membantu kebutuhan cetak harian—dari acara keluarga sampai kebutuhan bisnis.
+            Kami jaga tiga hal: <b>warna stabil</b>, <b>hasil rapi</b>, dan <b>komunikasi jelas</b>.
+          </p>
+
+          <div class="mt-6 grid sm:grid-cols-2 gap-4">
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
+              <p class="font-semibold">Kualitas yang konsisten</p>
+              <p class="mt-2 text-sm text-slate-300">Kontrol file, proof sebelum cetak, dan standar finishing rapi.</p>
+            </div>
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
+              <p class="font-semibold">Order fleksibel</p>
+              <p class="mt-2 text-sm text-slate-300">Bisa satuan atau banyak, bisa ambil atau kirim.</p>
+            </div>
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
+              <p class="font-semibold">Bisa bantu desain</p>
+              <p class="mt-2 text-sm text-slate-300">Dari rapihin layout sampai bikin desain dari nol.</p>
+            </div>
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
+              <p class="font-semibold">Respon cepat</p>
+              <p class="mt-2 text-sm text-slate-300">Estimasi dan update progress via WhatsApp.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="rounded-3xl border border-white/10 bg-gradient-to-b from-white/10 to-white/5 p-6 sm:p-8 shadow-soft">
+          <h3 class="text-xl font-semibold">Kenapa banyak yang balik lagi?</h3>
+          <ul class="mt-4 space-y-3 text-slate-300">
+            <li class="flex gap-3">
+              <span class="mt-1 h-2 w-2 rounded-full bg-indigo-400"></span>
+              <span>File dicek dulu biar minim risiko salah cetak.</span>
+            </li>
+            <li class="flex gap-3">
+              <span class="mt-1 h-2 w-2 rounded-full bg-indigo-400"></span>
+              <span>Rekomendasi bahan & finishing sesuai kebutuhan (hemat vs premium).</span>
+            </li>
+            <li class="flex gap-3">
+              <span class="mt-1 h-2 w-2 rounded-full bg-indigo-400"></span>
+              <span>Timeline jelas: kapan proof, kapan produksi, kapan selesai.</span>
+            </li>
+            <li class="flex gap-3">
+              <span class="mt-1 h-2 w-2 rounded-full bg-indigo-400"></span>
+              <span>Harga transparan: ukuran, bahan, jumlah, finishing.</span>
+            </li>
+          </ul>
+
+          <div class="mt-6 rounded-2xl border border-white/10 bg-slate-950/40 p-5">
+            <p class="text-sm text-slate-200 font-semibold">Jam Operasional</p>
+            <p class="mt-2 text-sm text-slate-300">Senin–Sabtu: 09.00–18.00 • Minggu/Libur: by appointment</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUK -->
+  <section id="produk" class="py-14 sm:py-20 border-t border-white/10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
+        <div>
+          <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight">Produk & Layanan</h2>
+          <p class="mt-3 text-slate-300">Pilih yang paling kamu butuhkan—kami bantu dari file sampai finishing.</p>
+        </div>
+        <a href="#contact" class="rounded-2xl border border-white/15 px-5 py-3 hover:bg-white/5 transition text-center">
+          Minta Pricelist
+        </a>
+      </div>
+
+      <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <!-- Undangan -->
+        <div class="rounded-3xl border border-white/10 bg-white/5 p-6 hover:bg-white/10 transition shadow-soft">
+          <div class="h-12 w-12 rounded-2xl bg-indigo-500/20 border border-white/10 flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-indigo-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l9 6 9-6M4 6h16a1 1 0 011 1v10a1 1 0 01-1 1H4a1 1 0 01-1-1V7a1 1 0 011-1z"/>
+            </svg>
+          </div>
+          <h3 class="mt-4 text-lg font-semibold">Undangan</h3>
+          <p class="mt-2 text-sm text-slate-300">Pernikahan, khitanan, aqiqah, acara kantor. Banyak pilihan kertas & finishing.</p>
+          <ul class="mt-4 text-sm text-slate-300 space-y-2">
+            <li>• Art paper / ivory / jasmine</li>
+            <li>• Laminasi doff/glossy</li>
+            <li>• Foil / emboss (opsional)</li>
+          </ul>
+        </div>
+
+        <!-- Brosur -->
+        <div class="rounded-3xl border border-white/10 bg-white/5 p-6 hover:bg-white/10 transition shadow-soft">
+          <div class="h-12 w-12 rounded-2xl bg-cyan-400/20 border border-white/10 flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-cyan-200" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2a2 2 0 012-2h2a2 2 0 012 2v2m-8 0h8m-8 0V7a2 2 0 012-2h4a2 2 0 012 2v10"/>
+            </svg>
+          </div>
+          <h3 class="mt-4 text-lg font-semibold">Brosur</h3>
+          <p class="mt-2 text-sm text-slate-300">Promosi usaha, event, menu, katalog mini. Bisa lipat 2/3.</p>
+          <ul class="mt-4 text-sm text-slate-300 space-y-2">
+            <li>• A5 / A4 / custom</li>
+            <li>• 1 sisi / bolak-balik</li>
+            <li>• Lipat 2 / lipat 3</li>
+          </ul>
+        </div>
+
+        <!-- Spanduk -->
+        <div class="rounded-3xl border border-white/10 bg-white/5 p-6 hover:bg-white/10 transition shadow-soft">
+          <div class="h-12 w-12 rounded-2xl bg-emerald-400/20 border border-white/10 flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-emerald-200" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h10M4 18h16"/>
+            </svg>
+          </div>
+          <h3 class="mt-4 text-lg font-semibold">Spanduk</h3>
+          <p class="mt-2 text-sm text-slate-300">Spanduk promosi, banner event, backdrop mini. Bisa finishing mata ayam.</p>
+          <ul class="mt-4 text-sm text-slate-300 space-y-2">
+            <li>• Flexi / banner (opsi)</li>
+            <li>• Mata ayam / jahit pinggir</li>
+            <li>• Ukuran custom</li>
+          </ul>
+        </div>
+
+        <!-- Kaos -->
+        <div class="rounded-3xl border border-white/10 bg-white/5 p-6 hover:bg-white/10 transition shadow-soft">
+          <div class="h-12 w-12 rounded-2xl bg-fuchsia-400/15 border border-white/10 flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-fuchsia-200" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l3 2 3-2 4 4-3 3v9H8v-9L5 9l4-4z"/>
+            </svg>
+          </div>
+          <h3 class="mt-4 text-lg font-semibold">Kaos</h3>
+          <p class="mt-2 text-sm text-slate-300">Kaos komunitas, event, kantor. Pilih bahan & ukuran. Bisa satuan.</p>
+          <ul class="mt-4 text-sm text-slate-300 space-y-2">
+            <li>• Sablon / DTF (opsi)</li>
+            <li>• Size lengkap</li>
+            <li>• Warna kaos variatif</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- process -->
+      <div class="mt-10 rounded-3xl border border-white/10 bg-gradient-to-b from-white/10 to-white/5 p-6 sm:p-8">
+        <h3 class="text-xl font-semibold">Alur Order (Simple)</h3>
+        <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
+          <div class="rounded-2xl border border-white/10 bg-slate-950/40 p-5">
+            <p class="text-xs text-slate-300">Step 1</p>
+            <p class="mt-1 font-semibold">Kirim kebutuhan</p>
+            <p class="mt-2 text-slate-300">Produk, ukuran, jumlah, deadline.</p>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-slate-950/40 p-5">
+            <p class="text-xs text-slate-300">Step 2</p>
+            <p class="mt-1 font-semibold">Cek file & proof</p>
+            <p class="mt-2 text-slate-300">Kami kirim preview sebelum cetak.</p>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-slate-950/40 p-5">
+            <p class="text-xs text-slate-300">Step 3</p>
+            <p class="mt-1 font-semibold">Produksi</p>
+            <p class="mt-2 text-slate-300">Mulai cetak setelah ACC.</p>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-slate-950/40 p-5">
+            <p class="text-xs text-slate-300">Step 4</p>
+            <p class="mt-1 font-semibold">Selesai & kirim</p>
+            <p class="mt-2 text-slate-300">Ambil di tempat / kirim kurir.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-14 sm:py-20 border-t border-white/10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight">FAQ</h2>
+      <p class="mt-3 text-slate-300">Pertanyaan yang sering ditanyakan sebelum order.</p>
+
+      <div class="mt-10 grid lg:grid-cols-2 gap-5">
+        <!-- item -->
+        <details class="group rounded-3xl border border-white/10 bg-white/5 p-6 open:bg-white/10 transition">
+          <summary class="cursor-pointer list-none flex items-start justify-between gap-4">
+            <div>
+              <p class="font-semibold">1) Bisa cetak satuan?</p>
+              <p class="mt-1 text-sm text-slate-300">Khusus kebutuhan mendadak atau sample.</p>
+            </div>
+            <span class="mt-1 rounded-xl border border-white/10 bg-slate-950/40 p-2">
+              <svg class="h-5 w-5 text-slate-200 group-open:rotate-180 transition" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </span>
+          </summary>
+          <div class="mt-4 text-sm text-slate-300 leading-relaxed">
+            Bisa. Untuk beberapa produk (mis. undangan/kaos) ada minimum tertentu tergantung bahan & proses. Chat kami untuk opsi paling hemat.
+          </div>
+        </details>
+
+        <details class="group rounded-3xl border border-white/10 bg-white/5 p-6 open:bg-white/10 transition">
+          <summary class="cursor-pointer list-none flex items-start justify-between gap-4">
+            <div>
+              <p class="font-semibold">2) File harus format apa?</p>
+              <p class="mt-1 text-sm text-slate-300">Supaya hasil tajam dan warna aman.</p>
+            </div>
+            <span class="mt-1 rounded-xl border border-white/10 bg-slate-950/40 p-2">
+              <svg class="h-5 w-5 text-slate-200 group-open:rotate-180 transition" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </span>
+          </summary>
+          <div class="mt-4 text-sm text-slate-300 leading-relaxed">
+            Ideal: PDF print-ready, AI, PSD. Bisa juga dari Canva (export PDF). Kalau ragu, kirim saja—kami bantu cek & rapikan.
+          </div>
+        </details>
+
+        <details class="group rounded-3xl border border-white/10 bg-white/5 p-6 open:bg-white/10 transition">
+          <summary class="cursor-pointer list-none flex items-start justify-between gap-4">
+            <div>
+              <p class="font-semibold">3) Berapa lama prosesnya?</p>
+              <p class="mt-1 text-sm text-slate-300">Estimasi tergantung antrean & finishing.</p>
+            </div>
+            <span class="mt-1 rounded-xl border border-white/10 bg-slate-950/40 p-2">
+              <svg class="h-5 w-5 text-slate-200 group-open:rotate-180 transition" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </span>
+          </summary>
+          <div class="mt-4 text-sm text-slate-300 leading-relaxed">
+            Umumnya 1–2 hari kerja setelah ACC proof. Untuk kebutuhan mendesak, ada opsi express (tergantung kapasitas).
+          </div>
+        </details>
+
+        <details class="group rounded-3xl border border-white/10 bg-white/5 p-6 open:bg-white/10 transition">
+          <summary class="cursor-pointer list-none flex items-start justify-between gap-4">
+            <div>
+              <p class="font-semibold">4) Bisa bantu desain dari nol?</p>
+              <p class="mt-1 text-sm text-slate-300">Untuk yang belum punya desain.</p>
+            </div>
+            <span class="mt-1 rounded-xl border border-white/10 bg-slate-950/40 p-2">
+              <svg class="h-5 w-5 text-slate-200 group-open:rotate-180 transition" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </span>
+          </summary>
+          <div class="mt-4 text-sm text-slate-300 leading-relaxed">
+            Bisa. Kamu cukup kirim referensi, teks, logo, dan ukuran. Kami buatkan draft, lalu revisi sesuai arahan.
+          </div>
+        </details>
+
+        <details class="group rounded-3xl border border-white/10 bg-white/5 p-6 open:bg-white/10 transition">
+          <summary class="cursor-pointer list-none flex items-start justify-between gap-4">
+            <div>
+              <p class="font-semibold">5) Bisa kirim ke luar kota?</p>
+              <p class="mt-1 text-sm text-slate-300">Order online tetap bisa.</p>
+            </div>
+            <span class="mt-1 rounded-xl border border-white/10 bg-slate-950/40 p-2">
+              <svg class="h-5 w-5 text-slate-200 group-open:rotate-180 transition" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </span>
+          </summary>
+          <div class="mt-4 text-sm text-slate-300 leading-relaxed">
+            Bisa. Kami bisa kirim via kurir/ekspedisi. Untuk spanduk/backdrop, pengemasan kami sesuaikan agar aman.
+          </div>
+        </details>
+
+        <details class="group rounded-3xl border border-white/10 bg-white/5 p-6 open:bg-white/10 transition">
+          <summary class="cursor-pointer list-none flex items-start justify-between gap-4">
+            <div>
+              <p class="font-semibold">6) Cara hitung harga gimana?</p>
+              <p class="mt-1 text-sm text-slate-300">Biar transparan.</p>
+            </div>
+            <span class="mt-1 rounded-xl border border-white/10 bg-slate-950/40 p-2">
+              <svg class="h-5 w-5 text-slate-200 group-open:rotate-180 transition" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </span>
+          </summary>
+          <div class="mt-4 text-sm text-slate-300 leading-relaxed">
+            Harga dipengaruhi oleh: ukuran, bahan, jumlah, cetak 1/2 sisi, dan finishing (laminasi, potong, mata ayam, dll).
+            Kirim detailnya, kami hitungkan dan berikan opsi hemat/premium.
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-14 sm:py-20 border-t border-white/10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-10">
+        <div>
+          <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight">Contact</h2>
+          <p class="mt-3 text-slate-300">
+            Kirim kebutuhan kamu—biar kami hitungkan cepat. Kalau belum punya file, tetap bisa konsultasi.
+          </p>
+
+          <div class="mt-8 grid gap-4">
+            <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+              <p class="text-sm text-slate-300">WhatsApp</p>
+              <p class="mt-1 font-semibold">+62 800-0000-0000</p>
+              <a class="mt-4 inline-flex rounded-2xl bg-emerald-400 text-slate-950 px-5 py-3 font-semibold hover:opacity-90 transition"
+                 href="https://wa.me/6280000000000?text=Halo%20CetakSatuan,%20saya%20mau%20tanya%20cetak%20..." target="_blank">
+                Chat WhatsApp
+              </a>
+            </div>
+
+            <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+              <p class="text-sm text-slate-300">Alamat</p>
+              <p class="mt-1 font-semibold">Isi alamat tokomu di sini</p>
+              <p class="mt-2 text-sm text-slate-300">Patokan: dekat … (opsional)</p>
+            </div>
+
+            <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+              <p class="text-sm text-slate-300">Email</p>
+              <p class="mt-1 font-semibold">cs@cetaksatuan.com</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form (front-end only) -->
+        <div class="rounded-3xl border border-white/10 bg-gradient-to-b from-white/10 to-white/5 p-6 sm:p-8 shadow-soft">
+          <h3 class="text-xl font-semibold">Form Permintaan Harga</h3>
+          <p class="mt-2 text-sm text-slate-300">Isi data, lalu klik “Kirim ke WhatsApp” (otomatis buat template chat).</p>
+
+          <form id="quoteForm" class="mt-6 grid gap-4">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <label class="grid gap-2">
+                <span class="text-sm text-slate-200">Nama</span>
+                <input id="nama" required class="rounded-2xl bg-slate-950/50 border border-white/10 px-4 py-3 outline-none focus:ring-2 focus:ring-white/20"
+                       placeholder="Nama kamu" />
+              </label>
+              <label class="grid gap-2">
+                <span class="text-sm text-slate-200">No. WhatsApp</span>
+                <input id="wa" class="rounded-2xl bg-slate-950/50 border border-white/10 px-4 py-3 outline-none focus:ring-2 focus:ring-white/20"
+                       placeholder="08xxxx" />
+              </label>
+            </div>
+
+            <label class="grid gap-2">
+              <span class="text-sm text-slate-200">Produk</span>
+              <select id="produkSelect" class="rounded-2xl bg-slate-950/50 border border-white/10 px-4 py-3 outline-none focus:ring-2 focus:ring-white/20">
+                <option>Undangan</option>
+                <option>Brosur</option>
+                <option>Spanduk</option>
+                <option>Kaos</option>
+              </select>
+            </label>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <label class="grid gap-2">
+                <span class="text-sm text-slate-200">Ukuran</span>
+                <input id="ukuran" class="rounded-2xl bg-slate-950/50 border border-white/10 px-4 py-3 outline-none focus:ring-2 focus:ring-white/20"
+                       placeholder="Contoh: A4 / 60x160cm / M" />
+              </label>
+              <label class="grid gap-2">
+                <span class="text-sm text-slate-200">Jumlah</span>
+                <input id="jumlah" type="number" min="1" class="rounded-2xl bg-slate-950/50 border border-white/10 px-4 py-3 outline-none focus:ring-2 focus:ring-white/20"
+                       placeholder="Contoh: 1 / 100 / 500" />
+              </label>
+            </div>
+
+            <label class="grid gap-2">
+              <span class="text-sm text-slate-200">Catatan (bahan, finishing, deadline)</span>
+              <textarea id="catatan" rows="4" class="rounded-2xl bg-slate-950/50 border border-white/10 px-4 py-3 outline-none focus:ring-2 focus:ring-white/20"
+                        placeholder="Contoh: kertas ivory, laminasi doff, selesai besok siang"></textarea>
+            </label>
+
+            <div class="flex flex-col sm:flex-row gap-3 pt-2">
+              <button type="submit"
+                      class="rounded-2xl bg-white text-slate-900 px-6 py-3 font-semibold hover:opacity-90 transition">
+                Kirim ke WhatsApp
+              </button>
+              <button type="reset"
+                      class="rounded-2xl border border-white/15 px-6 py-3 hover:bg-white/5 transition">
+                Reset
+              </button>
+            </div>
+
+            <p class="text-xs text-slate-400">
+              Catatan: form ini hanya membuat pesan WhatsApp (tanpa backend). Kamu bisa integrasikan ke API nanti.
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10">
+      <div class="grid md:grid-cols-3 gap-8">
+        <div>
+          <div class="flex items-center gap-3">
+            <div class="h-9 w-9 rounded-xl bg-gradient-to-br from-indigo-500 to-cyan-400 shadow-soft"></div>
+            <div class="leading-tight">
+              <p class="font-semibold tracking-tight">CetakSatuan</p>
+              <p class="text-xs text-slate-300">Percetakan satuan & cepat</p>
+            </div>
+          </div>
+          <p class="mt-4 text-sm text-slate-300 leading-relaxed">
+            Undangan, brosur, spanduk, kaos — bisa desain, revisi, dan konsultasi bahan.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-6 text-sm">
+          <div>
+            <p class="font-semibold">Menu</p>
+            <ul class="mt-3 space-y-2 text-slate-300">
+              <li><a class="hover:text-white transition" href="#about">About</a></li>
+              <li><a class="hover:text-white transition" href="#produk">Produk</a></li>
+              <li><a class="hover:text-white transition" href="#faq">FAQ</a></li>
+              <li><a class="hover:text-white transition" href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="font-semibold">Kontak</p>
+            <ul class="mt-3 space-y-2 text-slate-300">
+              <li>WA: +62 800-0000-0000</li>
+              <li>Email: cs@cetaksatuan.com</li>
+              <li>Alamat: Isi alamatmu</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+          <p class="font-semibold">Dapatkan Promo / Pricelist</p>
+          <p class="mt-2 text-sm text-slate-300">Klik WhatsApp, kami kirim pricelist & rekomendasi bahan.</p>
+          <a class="mt-4 inline-flex w-full justify-center rounded-2xl bg-emerald-400 text-slate-950 px-5 py-3 font-semibold hover:opacity-90 transition"
+             href="https://wa.me/6280000000000?text=Halo%20CetakSatuan,%20minta%20pricelist%20ya%20..." target="_blank">
+            Minta Pricelist via WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="mt-10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+        <p>© <span id="year"></span> CetakSatuan. All rights reserved.</p>
+        <p>Made with Tailwind CSS • Landing page template</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Footer year
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Mobile menu toggle
+    const btnMobile = document.getElementById("btnMobile");
+    const mobileMenu = document.getElementById("mobileMenu");
+    const iconOpen = document.getElementById("iconOpen");
+    const iconClose = document.getElementById("iconClose");
+
+    btnMobile.addEventListener("click", () => {
+      const isHidden = mobileMenu.classList.contains("hidden");
+      mobileMenu.classList.toggle("hidden");
+      iconOpen.classList.toggle("hidden");
+      iconClose.classList.toggle("hidden");
+      btnMobile.setAttribute("aria-label", isHidden ? "Tutup menu" : "Buka menu");
+    });
+
+    // Close mobile menu when clicking a link
+    mobileMenu.querySelectorAll("a").forEach(a => {
+      a.addEventListener("click", () => {
+        mobileMenu.classList.add("hidden");
+        iconOpen.classList.remove("hidden");
+        iconClose.classList.add("hidden");
+        btnMobile.setAttribute("aria-label", "Buka menu");
+      });
+    });
+
+    // Quote form -> WhatsApp message
+    const form = document.getElementById("quoteForm");
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+
+      const nama = document.getElementById("nama").value.trim();
+      const wa = document.getElementById("wa").value.trim();
+      const produk = document.getElementById("produkSelect").value;
+      const ukuran = document.getElementById("ukuran").value.trim();
+      const jumlah = document.getElementById("jumlah").value.trim();
+      const catatan = document.getElementById("catatan").value.trim();
+
+      const msg =
+`Halo CetakSatuan, saya mau minta penawaran.
+
+Nama: ${nama}
+WA: ${wa || "-"}
+Produk: ${produk}
+Ukuran: ${ukuran || "-"}
+Jumlah: ${jumlah || "-"}
+Catatan: ${catatan || "-"}
+
+Terima kasih.`;
+
+      const phone = "6280000000000"; // ganti ke nomor WA bisnismu
+      const url = "https://wa.me/" + phone + "?text=" + encodeURIComponent(msg);
+      window.open(url, "_blank");
+    });
+  </script>
+</body>
+</html>
